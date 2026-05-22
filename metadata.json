@@ -1,0 +1,6 @@
+{
+  "name": "Meme Maker",
+  "description": "Create up to 4-panel memes with custom text and images. Export in high quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
